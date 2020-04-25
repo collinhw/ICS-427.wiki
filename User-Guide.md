@@ -49,4 +49,4 @@ Please use this application only as it is intended, and the developers are not r
 
 ## Release License
 
-This application was created by Collin Wong, Olivia Murray, and Jarrin Kasuya. Please contact the software developers for the release license.
+This application was created by Collin Wong, Olivia Murray, and Jarrin Kasuya. Please contact the developers for the release license.
