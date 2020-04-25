@@ -41,3 +41,12 @@ To see all study groups that were created, click the List Group tab in the top m
 
 ## Security Notes and Disclaimers
 
+We take security and privacy very seriously. We will never ask for unneeded data from any user when registering for the application.
+
+This application was created as a part of ICS 427: Secure Development at the University of Hawai'i at Manoa for the Spring 2020 semester. Half-way through this semester, the world was unfortunately hit by the COVID-19 pandemic, which did severely impact the development of this application. Our thoughts go out to anyone in the community affected by this, and on behalf our development team, we want to thank all of the workers on the front lines who have helped with caring for our communities. We will get through this together!
+
+Please use this application only as it is intended, and the developers are not responsible for any actions that may occur as a result of using this application.
+
+## Release License
+
+This application was created by Collin Wong, Olivia Murray, and Jarrin Kasuya. Please contact the software developers for the release license.
